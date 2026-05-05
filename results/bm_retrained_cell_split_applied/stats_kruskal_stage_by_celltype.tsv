@@ -1,0 +1,6 @@
+cell_type	.y.	n	statistic	df	p	method
+B	mean_bm_retrained_age	634	26.4886019518717	4	2.52e-05	Kruskal-Wallis
+CD4T	mean_bm_retrained_age	644	34.5725751460377	4	5.69e-07	Kruskal-Wallis
+CD8T	mean_bm_retrained_age	633	34.3799884750351	4	6.23e-07	Kruskal-Wallis
+MONO	mean_bm_retrained_age	639	113.543569803412	4	1.28e-23	Kruskal-Wallis
+NK	mean_bm_retrained_age	634	317.449132688595	4	1.86e-67	Kruskal-Wallis

@@ -1,0 +1,2 @@
+cell_type	n_cells	n_train_cells	n_test_cells	n_train_pseudocells	n_test_pseudocells	n_model_genes	n_selected_genes	test_r	test_r2	test_mae	test_mse
+CD4T	84024	67219	16805	9400	9000	205	191	0.815335605589152	0.66477214974143	7.8295613694967	111.777111651308

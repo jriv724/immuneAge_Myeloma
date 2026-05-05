@@ -1,0 +1,2 @@
+cell_type	n_cells	n_train_cells	n_test_cells	n_train_pseudocells	n_test_pseudocells	n_model_genes	n_selected_genes	test_r	test_r2	test_mae	test_mse
+MONO	54312	43449	10863	8600	8100	307	297	0.865402091097319	0.748920779275612	6.62317485418412	82.3825180214915

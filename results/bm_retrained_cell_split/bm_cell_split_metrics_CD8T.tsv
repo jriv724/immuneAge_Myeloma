@@ -1,0 +1,2 @@
+cell_type	n_cells	n_train_cells	n_test_cells	n_train_pseudocells	n_test_pseudocells	n_model_genes	n_selected_genes	test_r	test_r2	test_mae	test_mse
+CD8T	51919	41535	10384	9200	9000	294	282	0.880067488169508	0.774518783732988	6.778362697809	74.9707344038863

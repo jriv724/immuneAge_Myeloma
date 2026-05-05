@@ -1,0 +1,6 @@
+stage_model	.y.	n	statistic	df	p	method
+NBM	mean_bm_retrained_age	876	4.36151091202419	4	0.359	Kruskal-Wallis
+MGUS	mean_bm_retrained_age	85	20.0368230465921	4	0.000491	Kruskal-Wallis
+SMM	mean_bm_retrained_age	140	22.2796786799826	4	0.000176	Kruskal-Wallis
+NDMM	mean_bm_retrained_age	1678	1270.69746708916	4	7.5e-274	Kruskal-Wallis
+RRMM	mean_bm_retrained_age	405	308.925115494379	4	1.29e-65	Kruskal-Wallis

@@ -1,0 +1,2 @@
+cell_type	n_cells	n_train_cells	n_test_cells	n_train_pseudocells	n_test_pseudocells	n_model_genes	n_selected_genes	test_r	test_r2	test_mae	test_mse
+B	34350	27480	6870	8700	8600	114	105	0.650867934575836	0.423629068259015	9.5278781363224	206.501901330131
