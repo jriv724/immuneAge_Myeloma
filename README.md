@@ -1,4 +1,4 @@
-# Bone Marrow Immune Age (scRNA-seq)
+# Bone Marrow Immune Age 
 
 This repository contains a lineage-aware framework for estimating immune system age from bone marrow single-cell RNA-seq data.
 
